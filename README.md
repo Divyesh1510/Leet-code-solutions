@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0001-two-sum) |
 | [0085-maximal-rectangle](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0085-maximal-rectangle) |
 ## Dynamic Programming
 |  |
@@ -35,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0002-add-two-numbers) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
