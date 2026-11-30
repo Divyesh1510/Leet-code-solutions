@@ -23,4 +23,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0085-maximal-rectangle) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
