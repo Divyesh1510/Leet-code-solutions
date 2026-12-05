@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0085-maximal-rectangle](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0085-maximal-rectangle) |
+| [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0042-trapping-rain-water) |
+| [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 ## Manacher
 |  |
 | ------- |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0055-jump-game) |
+| [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 ## Trie
 |  |
 | ------- |
@@ -197,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0056-merge-intervals) |
+| [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 ## Backtracking
 |  |
 | ------- |
@@ -267,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0056-merge-intervals) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
