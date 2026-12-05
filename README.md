@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0085-maximal-rectangle](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0085-maximal-rectangle) |
 | [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
+| [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0055-jump-game) |
 | [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
+| [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Trie
 |  |
 | ------- |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0056-merge-intervals) |
 | [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
+| [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Backtracking
 |  |
 | ------- |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0023-merge-k-sorted-lists) |
+| [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Merge Sort
 |  |
 | ------- |
