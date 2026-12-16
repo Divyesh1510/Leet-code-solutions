@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0085-maximal-rectangle](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0085-maximal-rectangle) |
+| [0846-hand-of-straights](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0846-hand-of-straights) |
 | [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 | [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Dynamic Programming
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0049-group-anagrams) |
+| [0846-hand-of-straights](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0846-hand-of-straights) |
 ## String
 |  |
 | ------- |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0055-jump-game) |
+| [0846-hand-of-straights](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0846-hand-of-straights) |
 | [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 | [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Trie
@@ -202,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0056-merge-intervals) |
+| [0846-hand-of-straights](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0846-hand-of-straights) |
 | [0881-boats-to-save-people](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/0881-boats-to-save-people) |
 | [2551-put-marbles-in-bags](https://github.com/Divyesh1510/Leet-code-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Backtracking
